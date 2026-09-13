@@ -1,3 +1,4 @@
+
 # Customer Churn Analysis
 
 An end-to-end churn analysis project: raw data cleaned in Python, explored with SQL, and visualized in an interactive Power BI dashboard.
